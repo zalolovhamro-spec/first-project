@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+}
+header {
+    display: flex;
+    gap: 600px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+ul {
+    display: flex;
+    gap: 20px;
+}
+li{
+    list-style: none;
+}
+.btn1 {
+   background-color: inherit;
+   border: none;
+}
+.btn2 {
+    background-color: #408CFF1A;
+    border-radius: 20px;
+    color: #4058FF;
+    border: none;
+    width: 132px;
+    height: 40px;
+}
+.a {
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+
+}
+.a1 h1 {
+    font-weight: 400;
+    font-size: 50px;
+}
+.a1 p {
+    color: gray;
+    font-size: 20px;
+}
+.a1 button {
+     background-color: #4058FF;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    width: 132px;
+    height: 40px;
+}
